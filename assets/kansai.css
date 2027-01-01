@@ -66,3 +66,18 @@
 }
 /* 選手写真は白い背景。白いページの上でも写真の形が分かるように、薄いグレーを敷く */
 .reel-p img, .pr .th, .pr .th img { background:#ececec; }
+/* 対戦カード: ユニフォームのデザイン画 */
+.vs > div { aspect-ratio:13/10; } .vs > div::after { background:linear-gradient(transparent 46%,var(--team) 74%); }
+.vs .t-osaka { background:radial-gradient(circle at 50% 30%,#d2474d,var(--team) 72%); } .vs .t-keishin { background:radial-gradient(circle at 50% 30%,#4a72b8,var(--team) 72%); }
+.vs img { inset:5% auto auto 50%; width:94%; margin:0; transform:translateX(-50%); filter:drop-shadow(0 14px 22px rgba(0,0,0,.35)); }
+.vs b { font-size:clamp(44px,5.6vw,84px); } .vs small { margin-top:14px; }
+@media (max-width:900px) { .vs b { margin-top:6px; font-size:13vw; } .vs span { font-size:12px; } .vs small { margin-top:10px; font-size:12px; } .vs > div { aspect-ratio:12/10; } }
+/* ユニフォーム欄 */
+.uf-t h3 { background:var(--team); color:#fff; } .uf-t h3 b { font-family:var(--jp); font-weight:900; letter-spacing:.02em; } .uf img { padding:28px 0 12px; }
+/* 大会ロゴ */
+.brand { align-items:center; gap:12px; } .brand > img { width:46px; height:auto; flex:none; } .brand > span { display:flex; align-items:baseline; gap:10px; }
+.ft-em { display:block; width:120px; height:auto; margin-bottom:24px; } .st-em { display:block; width:min(300px,70%); height:auto; margin-top:44px; }
+.lockup { margin-bottom:72px; } .lockup img { display:block; width:min(414px,100%); height:auto; margin:0 auto; }
+@media (max-width:900px) { .brand > img { width:40px; } .brand > span { flex-direction:column; align-items:flex-start; gap:0; } .st-em { width:200px; margin-top:28px; } .lockup { margin-bottom:48px; } .lockup img { width:280px; } }
+.shots img:nth-child(2) { object-position:center 8%; }
+.brand { flex-direction:row; }

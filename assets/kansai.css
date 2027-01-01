@@ -1,0 +1,68 @@
+/* 関西オールスターだけの追加分。style.css と kanto.css は関東のサイトの写しなので、直接は直さない。
+   色は白・薄いグレー・黒。赤は TEAM 大阪、紺は TEAM 京神 を表すところだけに使う。 */
+:root { --osaka:#a3191f; --keishin:#16356b; }
+.t-osaka { --team:var(--osaka); } .t-keishin { --team:var(--keishin); }
+.vs > div { aspect-ratio:16/10; } .vs > div::after { background:linear-gradient(transparent 30%,rgba(0,0,0,.35)); }
+.vs .t-osaka, .vs .t-keishin { background:var(--team); color:#fff; }
+.vs b { font-family:var(--jp); font-weight:900; letter-spacing:.02em; line-height:1; }
+.vs small { display:block; margin-top:16px; font-size:13px; font-weight:700; }
+.tm h2 { background:var(--team); color:#fff; } .tm h2 b, .sd > h3 b { font-family:var(--jp); font-weight:900; letter-spacing:.02em; }
+.sd > h3 { background:var(--team,#fff); border-color:var(--team,var(--black)); color:#fff; }
+.tm-f { object-position:center top; }
+
+/* 開催者の思い */
+.catch-l { white-space:normal; font-size:clamp(30px,4.1vw,56px); line-height:1.35; }
+.msg .biz { grid-template-columns:60px minmax(280px,4fr) 6fr; } .msg .biz-en { font-size:clamp(34px,3.5vw,48px); } .msg .biz h3 { line-height:1.7; } .msg .biz-body p + p { margin-top:18px; }
+.pl h3 { font-size:clamp(38px,4.6vw,66px); }
+.shots { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-bottom:72px; } .shots img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; } .shots img:first-child { grid-column:span 2; grid-row:span 2; height:100%; } .shots img:nth-child(2) { grid-column:span 3; grid-row:span 1; aspect-ratio:3/1.02; }
+.rep { display:grid; grid-template-columns:5fr 7fr; gap:56px; align-items:center; margin-bottom:88px; } .rep img { display:block; width:100%; height:auto; } .rep p { font-size:15px; font-weight:700; } .rep b { display:block; margin-top:8px; font-size:clamp(28px,3.4vw,44px); font-weight:900; line-height:1.3; letter-spacing:.06em; }
+
+/* 選手の写真の帯 */
+.reel-p img { height:clamp(220px,27vw,360px); aspect-ratio:4/5; object-position:center top; } .reel-p a { position:relative; color:#fff; text-decoration:none; } .reel-p span { position:absolute; left:0; bottom:0; padding:6px 12px; background:var(--team); font-size:13px; font-weight:900; line-height:1.5; }
+
+/* タイムテーブル */
+.tt { width:100%; border-collapse:collapse; border-top:2px solid var(--black); } .tt td { padding:22px 0; border-bottom:1px solid #cfcfcf; vertical-align:middle; }
+.tt td:first-child { width:170px; font-family:var(--en); font-size:38px; font-weight:700; line-height:1; letter-spacing:-.03em; } .tt b { font-size:18px; font-weight:900; } .tt small { display:block; font-family:var(--en); font-size:12px; font-weight:700; letter-spacing:.14em; color:var(--mid); } .tt td:last-child { width:220px; text-align:right; font-size:14px; font-weight:700; }
+.tt-n { margin-top:18px; font-size:13px; color:var(--mid); }
+
+/* クラウドファンディング・スポンサー */
+.cf { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; } .cf img { display:block; width:100%; height:auto; } .cf h3 { margin:0 0 20px; font-size:clamp(26px,3vw,40px); font-weight:900; line-height:1.45; } .cf p { font-size:16px; line-height:2.1; } .cf .btn { margin-top:28px; } .cf .cf-n { margin-top:12px; font-size:12px; opacity:.7; }
+.sp + .sp { margin-top:56px; } .sp h3 { display:flex; align-items:baseline; gap:14px; margin:0 0 20px; font-family:var(--en); font-size:34px; line-height:1; letter-spacing:-.03em; } .sp h3 small { font-size:12px; letter-spacing:.1em; }
+.sp ul { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin:0; padding:0; list-style:none; } .sp-top ul { grid-template-columns:1fr; } .sp-gold ul, .sp-partner ul { grid-template-columns:1fr 1fr; }
+.sp a { display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; padding:32px 24px 20px; background:#fff; border:1px solid var(--black); text-decoration:none; } .sp a:hover { background:#f6f6f6; } .sp a:hover img { opacity:.8; }
+.sp img { width:100%; height:76px; object-fit:contain; } .sp-top img { height:120px; } .sp-gold img { height:96px; } .sp span { margin-top:22px; font-size:12.5px; font-weight:700; }
+
+/* 選手のページ */
+.pr { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:72px; align-items:start; padding-bottom:110px; }
+.pr .th { display:block; width:100%; aspect-ratio:4/5; background:var(--gray); } .pr .th img { object-position:center top; } .pr-s { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:8px; }
+.pr-t { display:inline-block; padding:5px 16px; background:var(--team); color:#fff; font-size:13px; font-weight:900; letter-spacing:.06em; }
+.pr-no { margin:22px 0 0 -.04em; font-family:var(--en); font-size:clamp(96px,13vw,190px); font-weight:700; line-height:.84; letter-spacing:-.05em; }
+.pr h1 { margin:30px 0 0; font-size:clamp(32px,4.4vw,58px); font-weight:900; line-height:1.3; letter-spacing:.04em; } .pr-en { font-family:var(--en); font-size:17px; font-weight:700; letter-spacing:.06em; }
+.pr-g { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:24px 0 0; padding:0; list-style:none; } .pr-g li { display:flex; align-items:center; gap:8px; padding:4px 14px; border:1px solid var(--black); font-size:13px; font-weight:700; } .pr-g a { text-decoration:none; }
+.pr-b { margin-top:34px; font-size:16.5px; line-height:2.15; } .pr h2 { margin:52px 0 16px; font-family:var(--en); font-size:30px; line-height:1; letter-spacing:-.03em; } .pr .spec th { padding-right:20px; }
+.foot-nav { max-width:760px; }
+
+/* 観戦ガイド */
+.rk { background:#fff; border:1px solid var(--black); padding:32px; } .rk svg { display:block; width:100%; height:auto; } .rk text { font-family:var(--jp); font-size:15px; font-weight:700; text-anchor:middle; }
+.rk-l { display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin:24px 0 0; padding:0; list-style:none; } .rk-l li { display:flex; gap:18px; align-items:baseline; padding:14px 0; border-top:1px solid #cfcfcf; font-size:15px; } .rk-l b { flex:none; width:34px; font-family:var(--en); font-size:20px; } .rk-l .dot { color:#c8102e; }
+.biz-body strong { display:block; margin-top:14px; font-size:14.5px; } .biz-body h4 { margin:0; font-size:16px; } .biz-body p + h4 { margin-top:22px; } .biz-body p + p { margin-top:12px; } .biz-sub { font-size:13px; font-weight:700; color:var(--mid); }
+.rules .biz-en { font-size:clamp(38px,4.4vw,60px); }
+.end { text-align:center; } .end .btns { justify-content:center; margin-top:36px; } .end h2 { margin:0 0 14px; font-size:clamp(28px,4.4vw,54px); font-weight:900; }
+
+@media (max-width:900px) {
+  .vs > div { aspect-ratio:16/9; } .vs b { font-size:16vw; }
+  .msg .biz { grid-template-columns:1fr; } .rep, .cf, .pr { grid-template-columns:1fr; gap:32px; } .rep { margin-bottom:56px; } .shots { grid-template-columns:1fr 1fr; margin-bottom:48px; } .shots img:nth-child(2) { grid-column:span 2; aspect-ratio:3/2; } .shots img:last-child { display:block; }
+  .pr { padding-bottom:72px; } .rk-l { grid-template-columns:1fr; } .rk { padding:16px 12px; } .rk text { font-size:22px; }
+  .sp ul, .sp-gold ul { grid-template-columns:1fr 1fr; gap:10px; } .sp-top ul { grid-template-columns:1fr; } .sp a { padding:24px 14px 16px; } .sp img { height:58px; } .sp span { font-size:11px; text-align:center; }
+  .tt td { padding:16px 0; } .tt td:first-child { width:84px; font-size:24px; } .tt td:last-child { width:92px; font-size:12px; line-height:1.6; } .tt b { font-size:15px; line-height:1.6; display:block; }
+}
+/* 大学は9校なので3列 */
+@media (min-width:901px) { .uni { grid-template-columns:repeat(3,1fr); } .uni a { position:relative; min-height:150px; padding:26px 150px 24px 28px; } .uni img { position:absolute; right:26px; top:50%; margin:-48px 0 0; } }
+.nums b { white-space:nowrap; font-size:clamp(32px,5vw,66px); }
+.vs small { word-break:keep-all; overflow-wrap:anywhere; }
+@media (max-width:900px) {
+  .ct .btn { max-width:100%; gap:16px; padding-left:20px; padding-right:20px; white-space:normal; overflow-wrap:anywhere; font-size:clamp(11.5px,3.3vw,14px); }
+  .shots { grid-template-columns:repeat(6,1fr); } .shots img { grid-column:span 2; } .shots img:first-child, .shots img:nth-child(2) { grid-column:span 6; }
+}
+/* 選手写真は白い背景。白いページの上でも写真の形が分かるように、薄いグレーを敷く */
+.reel-p img, .pr .th, .pr .th img { background:#ececec; }

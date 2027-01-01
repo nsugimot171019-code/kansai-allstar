@@ -2,7 +2,7 @@
    色は白・薄いグレー・黒。赤は TEAM 大阪、紺は TEAM 京神 を表すところだけに使う。 */
 :root { --osaka:#a3191f; --keishin:#16356b; }
 .t-osaka { --team:var(--osaka); } .t-keishin { --team:var(--keishin); }
-.vs > div { aspect-ratio:16/10; } .vs > div::after { background:linear-gradient(transparent 30%,rgba(0,0,0,.35)); }
+.vs > a { aspect-ratio:16/10; } .vs > a::after { background:linear-gradient(transparent 30%,rgba(0,0,0,.35)); }
 .vs .t-osaka, .vs .t-keishin { background:var(--team); color:#fff; }
 .vs b { font-family:var(--jp); font-weight:900; letter-spacing:.02em; line-height:1; }
 .vs small { display:block; margin-top:16px; font-size:13px; font-weight:700; }
@@ -43,16 +43,16 @@
 .foot-nav { max-width:760px; }
 
 /* 観戦ガイド */
-.rk { background:#fff; border:1px solid var(--black); padding:32px; } .rk svg { display:block; width:100%; height:auto; } .rk text { font-family:var(--jp); font-size:15px; font-weight:700; text-anchor:middle; }
-.rk-l { display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin:24px 0 0; padding:0; list-style:none; } .rk-l li { display:flex; gap:18px; align-items:baseline; padding:14px 0; border-top:1px solid #cfcfcf; font-size:15px; } .rk-l b { flex:none; width:34px; font-family:var(--en); font-size:20px; } .rk-l .dot { color:#c8102e; }
+.rink { background:#fff; border:1px solid var(--black); padding:32px; } .rink svg { display:block; width:100%; height:auto; } .rink text { font-family:var(--jp); font-size:15px; font-weight:700; text-anchor:middle; }
+.rink-l { display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin:24px 0 0; padding:0; list-style:none; } .rink-l li { display:flex; gap:18px; align-items:baseline; padding:14px 0; border-top:1px solid #cfcfcf; font-size:15px; } .rink-l b { flex:none; width:34px; font-family:var(--en); font-size:20px; } .rink-l .dot { color:#c8102e; }
 .biz-body strong { display:block; margin-top:14px; font-size:14.5px; } .biz-body h4 { margin:0; font-size:16px; } .biz-body p + h4 { margin-top:22px; } .biz-body p + p { margin-top:12px; } .biz-sub { font-size:13px; font-weight:700; color:var(--mid); }
 .rules .biz-en { font-size:clamp(38px,4.4vw,60px); }
 .end { text-align:center; } .end .btns { justify-content:center; margin-top:36px; } .end h2 { margin:0 0 14px; font-size:clamp(28px,4.4vw,54px); font-weight:900; }
 
 @media (max-width:900px) {
-  .vs > div { aspect-ratio:16/9; } .vs b { font-size:16vw; }
+  .vs > a { aspect-ratio:16/9; } .vs b { font-size:16vw; }
   .msg .biz { grid-template-columns:1fr; } .rep, .cf, .pr { grid-template-columns:1fr; gap:32px; } .rep { margin-bottom:56px; } .shots { grid-template-columns:1fr 1fr; margin-bottom:48px; } .shots img:nth-child(2) { grid-column:span 2; aspect-ratio:3/2; } .shots img:last-child { display:block; }
-  .pr { padding-bottom:72px; } .rk-l { grid-template-columns:1fr; } .rk { padding:16px 12px; } .rk text { font-size:22px; }
+  .pr { padding-bottom:72px; } .rink-l { grid-template-columns:1fr; } .rink { padding:16px 12px; } .rink text { font-size:22px; }
   .sp ul, .sp-gold ul { grid-template-columns:1fr 1fr; gap:10px; } .sp-top ul { grid-template-columns:1fr; } .sp a { padding:24px 14px 16px; } .sp img { height:58px; } .sp span { font-size:11px; text-align:center; }
   .tt td { padding:16px 0; } .tt td:first-child { width:84px; font-size:24px; } .tt td:last-child { width:92px; font-size:12px; line-height:1.6; } .tt b { font-size:15px; line-height:1.6; display:block; }
 }
@@ -67,11 +67,11 @@
 /* 選手写真は白い背景。白いページの上でも写真の形が分かるように、薄いグレーを敷く */
 .reel-p img, .pr .th, .pr .th img { background:#ececec; }
 /* 対戦カード: ユニフォームのデザイン画 */
-.vs > div { aspect-ratio:13/10; } .vs > div::after { background:linear-gradient(transparent 46%,var(--team) 74%); }
+.vs > a { aspect-ratio:13/10; } .vs > a::after { background:linear-gradient(transparent 46%,var(--team) 74%); }
 .vs .t-osaka { background:radial-gradient(circle at 50% 30%,#d2474d,var(--team) 72%); } .vs .t-keishin { background:radial-gradient(circle at 50% 30%,#4a72b8,var(--team) 72%); }
 .vs img { inset:5% auto auto 50%; width:94%; margin:0; transform:translateX(-50%); filter:drop-shadow(0 14px 22px rgba(0,0,0,.35)); }
 .vs b { font-size:clamp(44px,5.6vw,84px); } .vs small { margin-top:14px; }
-@media (max-width:900px) { .vs b { margin-top:6px; font-size:13vw; } .vs span { font-size:12px; } .vs small { margin-top:10px; font-size:12px; } .vs > div { aspect-ratio:12/10; } }
+@media (max-width:900px) { .vs b { margin-top:6px; font-size:13vw; } .vs span { font-size:12px; } .vs small { margin-top:10px; font-size:12px; } .vs > a { aspect-ratio:12/10; } }
 /* ユニフォーム欄 */
 .uf-t h3 { background:var(--team); color:#fff; } .uf-t h3 b { font-family:var(--jp); font-weight:900; letter-spacing:.02em; } .uf img { padding:28px 0 12px; }
 /* 大会ロゴ */
@@ -81,3 +81,11 @@
 @media (max-width:900px) { .brand > img { width:40px; } .brand > span { flex-direction:column; align-items:flex-start; gap:0; } .st-em { width:200px; margin-top:28px; } .lockup { margin-bottom:48px; } .lockup img { width:280px; } }
 .shots img:nth-child(2) { object-position:center 8%; }
 .brand { flex-direction:row; }
+/* チームのページの見出し: 背景にユニフォーム */
+.tmh-osaka { background:#d0d3dc; } .tmh-keishin { background:#3d5f9c; color:#fff; }
+.tmh > img { left:77%; width:52%; transform:translate(-50%,0); top:84px; }
+.tmh-osaka::after { background:linear-gradient(90deg,rgba(226,228,234,.95) 20%,rgba(226,228,234,.6) 42%,rgba(226,228,234,0) 60%); } .tmh-keishin::after { background:linear-gradient(90deg,rgba(22,53,107,.96) 20%,rgba(22,53,107,.66) 42%,rgba(22,53,107,0) 60%); }
+.pr .spec { margin-top:44px; } .pr .spec th { width:190px; }
+@media (max-width:760px) { .tmh > img { left:50%; width:118%; top:70px; transform:translate(-50%,0); } .tmh .pg-list { padding-top:270px; } .tmh-osaka::after { background:linear-gradient(transparent 46%,rgba(226,228,234,.86) 64%,rgba(226,228,234,.97)); } .tmh-keishin::after { background:linear-gradient(transparent 46%,rgba(22,53,107,.84) 64%,rgba(22,53,107,.96)); } .pr .spec th { width:auto; } }
+.pg .spec { width:100%; }
+@media (max-width:760px) { .pg-list .pg-mk { font-size:clamp(40px,12.6vw,90px); } }
